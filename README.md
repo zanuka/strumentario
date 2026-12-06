@@ -1,8 +1,8 @@
 # Strumentario
 
-**One schema → shared instruments for agents and humans.**
+![Strumentario](./images/strumentario-hero.jpg)
 
-![One schema → shared instruments for agents and humans](images/strumentario-schema-diagram.png)
+**One schema → shared instruments for agents and humans.**
 
 Strumentario is a local-first MCP content toolkit. One schema produces a remote Streamable HTTP server, MCP App widgets across major web frameworks, AI SDK product paths, and agentic scaffolds — all measurable with Braintrust and designed to sit between durable project knowledge (Orto) and production factories (Maglio). Protocol first, product second, evals non-negotiable.
 
@@ -57,6 +57,8 @@ Generic MCP frameworks optimize for arbitrary tool authoring and boilerplate red
 Common outcome: developers still rebuild query / mutate / validate / list patterns per domain, ship fragile adapters, and have no reliable way to know whether a tool or scaffold change actually improved quality.
 
 ## The Vision
+
+![One schema → shared instruments for agents and humans](images/strumentario-schema-diagram.png)
 
 Strumentario starts from a schema (or a small set of domain resources) and produces:
 
